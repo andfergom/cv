@@ -104,9 +104,7 @@ export const skills = [
   'Angular',
   'Node.js',
   'Kotlin',
-  'CSS',
   'Magnolia',
-  'MVC',
   'Azure',
   'Google Analytics',
 ]
