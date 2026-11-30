@@ -17,6 +17,9 @@ export const development = [
     place: 'INNOCV Solutions S.L.U.',
     period: 'Julio 2022 – Mayo 2026',
     tasks: [
+      'Desarrollo de la web de La Tagliatella (cadena de restaurantes) con React y Magnolia',
+      'Desarrollo de la web de RESA (residencias de estudiantes) con Next.js y Drupal',
+      'Desarrollo de la app móvil de InterMundial (seguros de viaje) con React Native',
       'Mejora de React y React Native',
       'Utilización de Azure para la gestión de tareas',
       'Experiencia con cliente final y otros proyectos importantes',
