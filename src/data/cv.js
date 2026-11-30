@@ -33,7 +33,6 @@ export const development = [
       'Desarrollo desde su inicio de UXXI-App, la app móvil de Universitas XXI, software de gestión usado por más de 100 universidades, con React Native',
       'Aprendizaje de React y React Native',
       'Utilización de Jira para la gestión de tareas',
-      'Experiencia en proyectos importantes',
     ],
   },
   {
