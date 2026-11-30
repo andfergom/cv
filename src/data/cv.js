@@ -27,6 +27,7 @@ export const development = [
     place: 'IAGT “Amazing Software”',
     period: 'Enero 2020 – Julio 2022',
     tasks: [
+      'Desarrollo desde su inicio de UXXI-App, la app móvil de Universitas XXI, software de gestión usado por más de 100 universidades, con React Native',
       'Aprendizaje de React y React Native',
       'Utilización de Jira para la gestión de tareas',
       'Experiencia en proyectos importantes',
