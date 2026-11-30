@@ -295,10 +295,15 @@ button:focus-visible {
   padding-left: 20px;
 }
 
-.card li a {
+.task-link {
+  margin-left: 4px;
+  font-size: 0.88rem;
   font-weight: 600;
+  white-space: nowrap;
+}
+
+.task-link:hover {
   text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 /* Habilidades */

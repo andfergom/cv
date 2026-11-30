@@ -1,18 +1,16 @@
 // El año de inicio se saca del propio periodo ("Enero 2020 – Actualidad" -> 2020)
 const startYear = (period) => period.match(/\d{4}/)?.[0]
 
-// Un punto puede ser texto normal o llevar un enlace al proyecto en {link}
+// Un punto puede ser texto normal o llevar al final un enlace al proyecto
 function Task({ task }) {
   if (typeof task === 'string') return task
 
-  const [before, after] = task.text.split('{link}')
   return (
     <>
-      {before}
-      <a href={task.link.url} target="_blank" rel="noreferrer">
-        {task.link.label}
+      {task.text}{' '}
+      <a className="task-link" href={task.url} target="_blank" rel="noreferrer">
+        Ver web ↗
       </a>
-      {after}
     </>
   )
 }
