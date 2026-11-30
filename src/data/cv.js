@@ -38,7 +38,7 @@ export const development = [
     period: 'Enero 2020 – Julio 2022',
     tasks: [
       {
-        text: 'Desarrollo desde su inicio de UXXI-App, la app móvil de Universitas XXI, software de gestión usado por más de 100 universidades, con React Native',
+        text: 'Desarrollo desde su inicio de UXXI-App, la app móvil de Universitas XXI con React Native',
         url: 'https://www.universitasxxi.com/',
       },
       'Aprendizaje de React y React Native',
