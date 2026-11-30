@@ -99,14 +99,15 @@ export const courses = [
 export const skills = [
   'React',
   'React Native',
+  'Next.js',
+  'TypeScript',
   'Angular',
-  'Ionic',
   'Node.js',
+  'Kotlin',
   'CSS',
-  'Joomla',
+  'Magnolia',
   'MVC',
   'Azure',
-  'Jira',
   'Google Analytics',
 ]
 
