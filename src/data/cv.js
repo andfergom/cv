@@ -81,11 +81,13 @@ export const education = [
   {
     title:
       'Máster Universitario en Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Idiomas',
+    place: 'Universidad de Sevilla',
     period: 'Septiembre 2023 – Junio 2024',
   },
   {
     title: 'Grado en Ingeniería Informática – Tecnologías Informáticas',
-    note: '4º año en el Instituto Superior de Engenharia de Coimbra (ISEC), Portugal',
+    place: 'Universidad de Sevilla',
+    note: '4º año de Erasmus en el Instituto Superior de Engenharia de Coimbra (ISEC), Portugal',
     period: 'Septiembre 2013 – Septiembre 2020',
   },
   {
