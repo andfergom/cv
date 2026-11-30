@@ -20,9 +20,7 @@ export const development = [
       'Desarrollo de la web de La Tagliatella (cadena de restaurantes) con React y Magnolia',
       'Desarrollo de la web de RESA (residencias de estudiantes) con Next.js y Drupal',
       'Desarrollo de la app móvil de InterMundial (seguros de viaje) con React Native',
-      'Mejora de React y React Native',
       'Utilización de Azure para la gestión de tareas',
-      'Experiencia con cliente final y otros proyectos importantes',
     ],
   },
   {
@@ -112,6 +110,7 @@ export const skills = [
   'Node.js',
   'Kotlin',
   'Magnolia',
+  'Drupal',
   'Azure',
   'Google Analytics',
   'Git',
