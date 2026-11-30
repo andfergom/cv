@@ -1,4 +1,4 @@
-import photo from '../assets/foto.png'
+import photo from '../assets/foto.jpg'
 
 function Header({ profile }) {
   return (
