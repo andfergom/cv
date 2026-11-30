@@ -10,8 +10,8 @@ export const profile = {
 
 export const experience = [
   {
-    role: 'Profesor',
-    company: 'Instituto Tecnológico Pablo de la Torre',
+    title: 'Profesor',
+    place: 'Instituto Tecnológico Pablo de la Torre',
     period: 'Octubre 2026 – Actualidad',
     tasks: [
       'Tutor de 2º Grado de DAW',
@@ -20,8 +20,8 @@ export const experience = [
     ],
   },
   {
-    role: 'Profesor adjunto',
-    company: 'SAFA Ntra. Sra. de los Reyes',
+    title: 'Profesor adjunto',
+    place: 'SAFA Ntra. Sra. de los Reyes',
     period: 'Enero 2024 – Junio 2024',
     tasks: [
       'Elaboración de unidades didácticas',
@@ -30,8 +30,8 @@ export const experience = [
     ],
   },
   {
-    role: 'Desarrollador Front-End',
-    company: 'INNOCV Solutions S.L.U.',
+    title: 'Desarrollador Front-End',
+    place: 'INNOCV Solutions S.L.U.',
     period: 'Julio 2022 – Mayo 2026',
     tasks: [
       'Mejora de React y React Native',
@@ -40,8 +40,8 @@ export const experience = [
     ],
   },
   {
-    role: 'Desarrollador Front-End',
-    company: 'IAGT “Amazing Software”',
+    title: 'Desarrollador Front-End',
+    place: 'IAGT “Amazing Software”',
     period: 'Enero 2020 – Actualidad',
     tasks: [
       'Aprendizaje de React y React Native',
@@ -50,8 +50,8 @@ export const experience = [
     ],
   },
   {
-    role: 'Desarrollador Front-End',
-    company: 'Insinno España',
+    title: 'Desarrollador Front-End',
+    place: 'Insinno España',
     period: 'Mayo 2019 – Noviembre 2019',
     tasks: [
       'Aprendizaje de Node.js, Ionic y Angular',
@@ -60,8 +60,8 @@ export const experience = [
     ],
   },
   {
-    role: 'Técnico Informático de Proyecto',
-    company: 'Khalma Wellness',
+    title: 'Técnico Informático de Proyecto',
+    place: 'Khalma Wellness',
     period: 'Abril 2017 – Junio 2017',
     tasks: [
       'Revisión de fallos de la web en producción',
@@ -84,7 +84,7 @@ export const education = [
   },
   {
     title: 'Título de Bachillerato de Ciencias',
-    center: 'IES San Isidoro',
+    place: 'IES San Isidoro',
     period: 'Septiembre 2010 – Junio 2013',
   },
 ]

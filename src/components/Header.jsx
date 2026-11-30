@@ -2,22 +2,27 @@ import photo from '../assets/foto.png'
 
 function Header({ profile }) {
   return (
-    <header className="header">
-      <img className="header__photo" src={photo} alt={profile.name} />
-      <div>
-        <h1>{profile.name}</h1>
-        <p className="header__title">{profile.title}</p>
-        <ul className="contact">
-          <li>{profile.location}</li>
-          <li>
-            <a href={`mailto:${profile.email}`}>{profile.email}</a>
-          </li>
-          <li>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+    <header className="hero">
+      <div className="hero__inner">
+        <img className="hero__photo" src={photo} alt={profile.name} />
+        <div>
+          <h1>{profile.name}</h1>
+          <p className="hero__title">{profile.title}</p>
+          <p className="hero__location">{profile.location}</p>
+          <div className="hero__links">
+            <a className="btn" href={`mailto:${profile.email}`}>
+              {profile.email}
+            </a>
+            <a
+              className="btn"
+              href={profile.linkedin}
+              target="_blank"
+              rel="noreferrer"
+            >
               LinkedIn
             </a>
-          </li>
-        </ul>
+          </div>
+        </div>
       </div>
     </header>
   )
