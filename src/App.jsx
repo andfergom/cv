@@ -37,11 +37,16 @@ function App() {
           <div className="grid">
             <div className="box">
               <h3>Tecnologías</h3>
-              <ul className="tags">
-                {skills.map((skill) => (
-                  <li key={skill}>{skill}</li>
-                ))}
-              </ul>
+              {skills.map(({ group, items }) => (
+                <div className="skill-group" key={group}>
+                  <p className="skill-group__name">{group}</p>
+                  <ul className="tags">
+                    {items.map((skill) => (
+                      <li key={skill}>{skill}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
             <div className="box">
               <h3>Idiomas</h3>
@@ -59,7 +64,15 @@ function App() {
       </main>
 
       <footer className="footer">
-        © {new Date().getFullYear()} {profile.name}
+        <p className="footer__links">
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={profile.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </p>
+        <p>
+          © {new Date().getFullYear()} {profile.name}
+        </p>
       </footer>
     </>
   )

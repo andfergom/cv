@@ -111,21 +111,13 @@ export const education = [
 ]
 
 export const skills = [
-  'JavaScript',
-  'HTML',
-  'CSS',
-  'React',
-  'React Native',
-  'Next.js',
-  'TypeScript',
-  'Angular',
-  'Node.js',
-  'Kotlin',
-  'Magnolia',
-  'Drupal',
-  'Azure',
-  'Google Analytics',
-  'Git',
+  {
+    group: 'Web',
+    items: ['JavaScript', 'HTML', 'CSS', 'React', 'Next.js', 'TypeScript', 'Angular', 'Node.js'],
+  },
+  { group: 'Móvil', items: ['React Native', 'Kotlin'] },
+  { group: 'CMS', items: ['Magnolia', 'Drupal'] },
+  { group: 'Herramientas', items: ['Git', 'Azure', 'Google Analytics'] },
 ]
 
 export const languages = [
