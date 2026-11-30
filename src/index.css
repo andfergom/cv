@@ -296,6 +296,12 @@ button:focus-visible {
   padding-left: 20px;
 }
 
+.card li a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* Habilidades */
 .grid {
   display: grid;

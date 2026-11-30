@@ -1,6 +1,22 @@
 // El año de inicio se saca del propio periodo ("Enero 2020 – Actualidad" -> 2020)
 const startYear = (period) => period.match(/\d{4}/)?.[0]
 
+// Un punto puede ser texto normal o llevar un enlace al proyecto en {link}
+function Task({ task }) {
+  if (typeof task === 'string') return task
+
+  const [before, after] = task.text.split('{link}')
+  return (
+    <>
+      {before}
+      <a href={task.link.url} target="_blank" rel="noreferrer">
+        {task.link.label}
+      </a>
+      {after}
+    </>
+  )
+}
+
 function Timeline({ items, headingLevel = 3 }) {
   const Title = `h${headingLevel}`
 
@@ -17,7 +33,9 @@ function Timeline({ items, headingLevel = 3 }) {
             {item.tasks && (
               <ul>
                 {item.tasks.map((task) => (
-                  <li key={task}>{task}</li>
+                  <li key={task.text ?? task}>
+                    <Task task={task} />
+                  </li>
                 ))}
               </ul>
             )}
