@@ -24,9 +24,9 @@ function App() {
 
         <Section id="experiencia" title="Experiencia profesional">
           <h3 className="subtitle">Desarrollo</h3>
-          <Timeline items={development} />
+          <Timeline items={development} headingLevel={4} />
           <h3 className="subtitle">Docencia</h3>
-          <Timeline items={teaching} />
+          <Timeline items={teaching} headingLevel={4} />
         </Section>
 
         <Section id="formacion" title="Formación">

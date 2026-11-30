@@ -1,14 +1,16 @@
 // El año de inicio se saca del propio periodo ("Enero 2020 – Actualidad" -> 2020)
 const startYear = (period) => period.match(/\d{4}/)?.[0]
 
-function Timeline({ items }) {
+function Timeline({ items, headingLevel = 3 }) {
+  const Title = `h${headingLevel}`
+
   return (
     <ol className="timeline">
       {items.map((item) => (
         <li className="timeline__item" key={item.title + item.period}>
           <span className="timeline__year">{startYear(item.period)}</span>
           <div className="card">
-            <h3>{item.title}</h3>
+            <Title>{item.title}</Title>
             {item.place && <p className="card__place">{item.place}</p>}
             <p className="card__date">{item.period}</p>
             {item.note && <p className="card__note">{item.note}</p>}
