@@ -5,30 +5,10 @@ export const profile = {
   email: 'andresfernandezgomez@gmail.com',
   linkedin: 'https://www.linkedin.com/in/andresfernandezgomezdesarrollador',
   summary:
-    'Estoy dispuesto a desarrollar mi carrera profesional, dando lo mejor de mí para conseguir mis propias metas. Me considero un trabajador responsable, flexible, con una actitud positiva y una supervisión proactiva. Además, tengo una gran habilidad para trabajar en equipo.',
+    'Desarrollador Front-End con 6 años de experiencia. Empecé en el mundo de las apps móviles con React Native y, dos años después, decidí dar el salto al desarrollo web para seguir creciendo, aprendiendo React. Desde entonces me he centrado en la parte web y, por el camino, he trabajado también con otras tecnologías que verás más abajo.',
 }
 
 export const experience = [
-  {
-    title: 'Profesor',
-    place: 'Instituto Tecnológico Pablo de la Torre',
-    period: 'Octubre 2026 – Actualidad',
-    tasks: [
-      'Tutor de 2º Grado de DAW',
-      'Formación de asignaturas de programación',
-      'Elaboración de programaciones didácticas',
-    ],
-  },
-  {
-    title: 'Profesor adjunto',
-    place: 'SAFA Ntra. Sra. de los Reyes',
-    period: 'Enero 2024 – Junio 2024',
-    tasks: [
-      'Elaboración de unidades didácticas',
-      'Talleres y laboratorios',
-      'Gestión de entornos virtuales',
-    ],
-  },
   {
     title: 'Desarrollador Front-End',
     place: 'INNOCV Solutions S.L.U.',
@@ -42,7 +22,7 @@ export const experience = [
   {
     title: 'Desarrollador Front-End',
     place: 'IAGT “Amazing Software”',
-    period: 'Enero 2020 – Actualidad',
+    period: 'Enero 2020 – Julio 2022',
     tasks: [
       'Aprendizaje de React y React Native',
       'Utilización de Jira para la gestión de tareas',
@@ -67,6 +47,26 @@ export const experience = [
       'Revisión de fallos de la web en producción',
       'Inserción de Google Analytics',
       'Diseño de la web',
+    ],
+  },
+  {
+    title: 'Profesor',
+    place: 'Instituto Tecnológico Pablo de la Torre',
+    period: 'Octubre 2026 – Actualidad',
+    tasks: [
+      'Tutor de 2º Grado de DAW',
+      'Formación de asignaturas de programación',
+      'Elaboración de programaciones didácticas',
+    ],
+  },
+  {
+    title: 'Profesor adjunto',
+    place: 'SAFA Ntra. Sra. de los Reyes',
+    period: 'Enero 2024 – Junio 2024',
+    tasks: [
+      'Elaboración de unidades didácticas',
+      'Talleres y laboratorios',
+      'Gestión de entornos virtuales',
     ],
   },
 ]
@@ -97,6 +97,9 @@ export const courses = [
 ]
 
 export const skills = [
+  'JavaScript',
+  'HTML',
+  'CSS',
   'React',
   'React Native',
   'Next.js',
@@ -107,6 +110,7 @@ export const skills = [
   'Magnolia',
   'Azure',
   'Google Analytics',
+  'Git',
 ]
 
 export const languages = [
