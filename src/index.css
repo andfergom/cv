@@ -67,6 +67,10 @@ a {
   color: #bfdbfe;
 }
 
+.hero__title span {
+  display: block;
+}
+
 .hero__location {
   margin: 0 0 18px;
   color: #cbd5e1;
@@ -173,9 +177,13 @@ a {
 }
 
 .subtitle {
-  margin: 36px 0 20px;
+  margin: 0 0 18px;
   color: var(--muted);
   font-size: 1.1rem;
+}
+
+.timeline + .subtitle {
+  margin-top: 36px;
 }
 
 /* Línea temporal */

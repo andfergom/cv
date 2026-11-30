@@ -4,9 +4,9 @@ import Section from './components/Section'
 import Timeline from './components/Timeline'
 import {
   profile,
-  experience,
+  development,
+  teaching,
   education,
-  courses,
   skills,
   languages,
 } from './data/cv'
@@ -23,13 +23,14 @@ function App() {
         </Section>
 
         <Section id="experiencia" title="Experiencia profesional">
-          <Timeline items={experience} />
+          <h3 className="subtitle">Desarrollo</h3>
+          <Timeline items={development} />
+          <h3 className="subtitle">Docencia</h3>
+          <Timeline items={teaching} />
         </Section>
 
         <Section id="formacion" title="Formación">
           <Timeline items={education} />
-          <h3 className="subtitle">Cursos y certificaciones</h3>
-          <Timeline items={courses} />
         </Section>
 
         <Section id="habilidades" title="Habilidades">

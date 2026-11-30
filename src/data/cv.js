@@ -1,6 +1,9 @@
 export const profile = {
   name: 'Andrés Fernández',
-  title: 'Ingeniero Técnico Informático',
+  title: [
+    'Graduado en Ingeniería Informática',
+    'Desarrollador Front-End · React / React Native',
+  ],
   location: 'Sevilla, España',
   email: 'andresfernandezgomez@gmail.com',
   linkedin: 'https://www.linkedin.com/in/andresfernandezgomezdesarrollador',
@@ -8,7 +11,7 @@ export const profile = {
     'Desarrollador Front-End con 6 años de experiencia. Empecé en el mundo de las apps móviles con React Native y, dos años después, decidí dar el salto al desarrollo web para seguir creciendo, aprendiendo React. Desde entonces me he centrado en la parte web y, por el camino, he trabajado también con otras tecnologías que verás más abajo.',
 }
 
-export const experience = [
+export const development = [
   {
     title: 'Desarrollador Front-End',
     place: 'INNOCV Solutions S.L.U.',
@@ -49,13 +52,16 @@ export const experience = [
       'Diseño de la web',
     ],
   },
+]
+
+export const teaching = [
   {
     title: 'Profesor',
     place: 'Instituto Tecnológico Pablo de la Torre',
     period: 'Octubre 2026 – Actualidad',
     tasks: [
       'Tutor de 2º Grado de DAW',
-      'Formación de asignaturas de programación',
+      'Impartición de módulos de programación (React, PHP/Laravel, Java, Kotlin)',
       'Elaboración de programaciones didácticas',
     ],
   },
@@ -79,20 +85,13 @@ export const education = [
   },
   {
     title: 'Grado en Ingeniería Informática – Tecnologías Informáticas',
-    note: '4º año en la Universidad de Coimbra, Portugal',
+    note: '4º año en el Instituto Superior de Engenharia de Coimbra (ISEC), Portugal',
     period: 'Septiembre 2013 – Septiembre 2020',
   },
   {
     title: 'Título de Bachillerato de Ciencias',
     place: 'IES San Isidoro',
     period: 'Septiembre 2010 – Junio 2013',
-  },
-]
-
-export const courses = [
-  {
-    title: 'Curso de Desarrollo de páginas web CSS y Joomla',
-    period: 'Noviembre 2019 – Enero 2020',
   },
 ]
 
@@ -114,6 +113,6 @@ export const skills = [
 ]
 
 export const languages = [
-  { name: 'Inglés', level: 'Medio' },
-  { name: 'Portugués', level: 'Bajo' },
+  { name: 'Inglés', level: 'B1' },
+  { name: 'Portugués', level: 'A2' },
 ]
