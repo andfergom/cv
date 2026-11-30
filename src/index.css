@@ -188,46 +188,56 @@ a {
 
 /* Línea temporal */
 .timeline {
-  position: relative;
   margin: 0;
   padding: 0;
   list-style: none;
-}
-
-.timeline::before {
-  content: '';
-  position: absolute;
-  top: 8px;
-  bottom: 8px;
-  left: 75px;
-  width: 2px;
-  background: var(--line);
+  --dot: 16px;
+  --dot-top: 21px;
+  --gap: 22px;
 }
 
 .timeline__item {
   position: relative;
   display: flex;
   gap: 40px;
-  margin-bottom: 22px;
+  margin-bottom: var(--gap);
 }
 
+.timeline__item:last-child {
+  margin-bottom: 0;
+}
+
+/* Punto */
 .timeline__item::before {
   content: '';
   position: absolute;
-  top: 22px;
-  left: 69px;
-  width: 14px;
-  height: 14px;
+  z-index: 1;
+  top: var(--dot-top);
+  left: 68px;
+  width: var(--dot);
+  height: var(--dot);
   border: 3px solid var(--accent);
   border-radius: 50%;
   background: var(--card);
 }
 
+/* Tramo de línea hasta el siguiente punto (el último no lleva) */
+.timeline__item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: calc(var(--dot-top) + var(--dot) / 2);
+  bottom: calc(-1 * (var(--gap) + var(--dot-top) + var(--dot) / 2));
+  left: 75px;
+  width: 2px;
+  background: var(--line);
+}
+
 .timeline__year {
   width: 56px;
-  padding-top: 16px;
+  padding-top: calc(var(--dot-top) + var(--dot) / 2 - 0.8em);
   flex-shrink: 0;
   text-align: right;
+  line-height: 1.6;
   font-weight: 700;
   color: var(--accent);
 }
@@ -380,8 +390,8 @@ a {
     padding: 0 16px 32px;
   }
 
-  .timeline::before {
-    left: 6px;
+  .timeline {
+    --dot-top: 5px;
   }
 
   .timeline__item {
@@ -391,8 +401,11 @@ a {
   }
 
   .timeline__item::before {
-    top: 4px;
     left: 0;
+  }
+
+  .timeline__item:not(:last-child)::after {
+    left: 7px;
   }
 
   .timeline__year {
@@ -407,6 +420,15 @@ a {
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm;
+  }
+
+  html {
+    font-size: 11.5px;
+  }
+
   :root {
     background: #fff;
   }
@@ -417,10 +439,25 @@ a {
   }
 
   .hero {
-    padding: 0 0 20px;
+    padding: 0 0 14px;
     background: none;
     color: var(--text);
     border-bottom: 2px solid var(--accent);
+  }
+
+  .hero__inner {
+    max-width: none;
+    gap: 24px;
+  }
+
+  .hero__photo {
+    width: 96px;
+    height: 96px;
+    border: 0;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
   }
 
   .hero__title {
@@ -428,6 +465,7 @@ a {
   }
 
   .hero__location {
+    margin-bottom: 8px;
     color: var(--muted);
   }
 
@@ -438,17 +476,65 @@ a {
   }
 
   .content {
+    max-width: none;
     padding: 0;
   }
 
   .section {
-    padding-top: 24px;
+    padding-top: 16px;
+  }
+
+  .section h2 {
+    margin-bottom: 10px;
+    font-size: 1.35rem;
+    break-after: avoid;
+  }
+
+  .summary {
+    padding: 10px 16px;
+    background: none;
+  }
+
+  .subtitle {
+    margin-bottom: 8px;
+    break-after: avoid;
+  }
+
+  .timeline + .subtitle {
+    margin-top: 14px;
+  }
+
+  .timeline {
+    --gap: 8px;
+    --dot-top: 10px;
+  }
+
+  .timeline__item {
+    gap: 30px;
+  }
+
+  /* En papel la línea se partiría entre páginas, así que solo dejo los puntos */
+  .timeline__item:not(:last-child)::after {
+    display: none;
   }
 
   .card,
   .box {
+    padding: 8px 14px;
     box-shadow: none;
     border: 1px solid #e2e8f0;
     break-inside: avoid;
+  }
+
+  .card__date {
+    margin-top: 4px;
+  }
+
+  .card ul {
+    margin-top: 4px;
+  }
+
+  .tags li {
+    padding: 2px 10px;
   }
 }
